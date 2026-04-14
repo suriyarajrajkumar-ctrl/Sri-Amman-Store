@@ -1,0 +1,8 @@
+loaded_h_0(function(_){var window=this;
+_.jDg=_.y("T89alf",[_.vi,_.Kfb,_.SAg]);
+_.v("T89alf");
+var kDg=class extends _.ks{static Sa(){return{Jc:{Gc:_.Np},service:{oe:_.Nxg,Qg:_.UAg},jsdata:{params:{ctor:_.tR}}}}constructor(a){super();this.oe=a.service.oe;this.Qg=a.service.Qg;this.Gc=a.Jc.Gc;this.item=a.jsdata.params.getItem();this.client=a.jsdata.params.Du();this.sC=_.KBg(a.jsdata.params);this.Bna=_.B(a.jsdata.params,17);this.Qg.rmc(this.getRoot().el())}async oa(a){var b=(0,_.Pf)(),c=b();b=b(1);try{const d=a.rb.el();this.oe.logClick(d);let e;const f=(e=this.sC)==null?void 0:e.filter(g=>_.Bj(g,
+2)!==3&&_.Bj(g,2)!==4&&_.Bj(g,2)!==5);if(f.length!==0)if(_.HLe&&f.length>1){const g={title:this.Gc.oa(_.uBg),content:this.Gc.oa(_.tBg),kAa:this.Gc.oa(_.uBg),Fsb:this.Gc.oa(_.sBg),Ta:"AbjLGb"};b(await c(this.Qg.Da(g))).actionId==="ok"&&this.trigger("RsSTZ",{item:this.item,client:this.client,sC:f,Bna:this.Bna})}else this.trigger("RsSTZ",{item:this.item,client:this.client,sC:f,Bna:this.Bna});this.trigger("llfO5c")}finally{c()}}};kDg.prototype.$wa$l4nZKc=function(){return this.oa};_.os(_.jDg,kDg);
+_.x();
+});
+// Google Inc.

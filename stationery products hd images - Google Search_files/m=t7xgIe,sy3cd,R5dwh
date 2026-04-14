@@ -1,0 +1,13 @@
+loaded_h_0(function(_){var window=this;
+_.v("t7xgIe");
+
+_.x();
+_.Sxg=_.y("R5dwh",[_.Lfb,_.Jfb,_.Kfb]);
+_.v("R5dwh");
+var Txg=class extends _.ks{static Sa(){return{service:{focus:_.Rxg,page:_.Mxg,oe:_.Nxg}}}constructor(a){super();this.focus=a.service.focus;this.Aa=new _.ro(a.service.page.oa);this.Oc=_.ki(this.getData("isDesktop"),!1);this.oe=a.service.oe;const b=this.getRoot().el().clientHeight;let c=!1,d=0,e=0;document.documentElement.style.scrollbarGutter="stable";if(this.Oc){const f=g=>{this.W3()&&(g.key==="Escape"&&this.oa(),g.key!=="Tab"&&g.stopPropagation())};document.addEventListener("keydown",f,!0);this.addOnDisposeCallback(()=>
+{document.removeEventListener("keydown",f,!0)})}else this.getRoot().el().addEventListener("touchstart",f=>{f instanceof TouchEvent&&(d=f.touches[0].clientY,c=d<=b)}),this.getRoot().el().addEventListener("touchmove",f=>{c&&f instanceof TouchEvent&&(e=f.touches[0].clientY,e-d>b/4&&this.oa())}),this.getRoot().el().addEventListener("touchend",()=>{c=!1}),this.getRoot().el().addEventListener("scroll",()=>{const f=this.getRoot().el().scrollTop>this.Ia("GGAcbc").el().clientHeight;this.getRoot().toggleClass("BPJAhd",
+f)})}Rd(){this.focus.oa||_.Oxg(this.focus);this.getRoot().addClass("kEr8S");this.Aa.addClass("o2jCqf");_.Pxg(this.focus,this.getRoot())}oa(){this.oe.logClick(this.Ia("GGAcbc").el());this.notify("Bvpvue");this.Ba(void 0,!0)}Ca(){this.notify("F8oiKc")}Ba(a,b=!1){this.trigger("dilFCd");return new Promise(()=>{this.getRoot().removeClass("kEr8S");this.Aa.removeClass("o2jCqf");b&&_.Qxg(this.focus);_.dgb.setTimeout(()=>{this.getRoot().remove()},500)})}W3(){return this.getRoot().hasClass("kEr8S")}};
+Txg.prototype.$wa$fuZzMe=function(){return this.Ba};Txg.prototype.$wa$V3upec=function(){return this.Ca};Txg.prototype.$wa$Zpug7c=function(){return this.oa};Txg.prototype.$wa$npT2md=function(){return this.Rd};_.os(_.Sxg,Txg);
+_.x();
+});
+// Google Inc.
